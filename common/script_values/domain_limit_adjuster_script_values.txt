@@ -1,0 +1,162 @@
+﻿
+additional_domain_limit_for_count = {
+	value = 1
+	if = {
+		limit = { has_game_rule = two_for_count }
+		multiply = 2
+	}
+	else_if = {
+		limit = { has_game_rule = three_for_count }
+		multiply = 3
+	}
+}
+
+additional_domain_limit_for_duke = {
+	value = 1
+	if = {
+		limit = { has_game_rule = two_for_duke }
+		multiply = 2
+	}
+	else_if = {
+		limit = { has_game_rule = three_for_duke }
+		multiply = 3
+	}
+	else_if = {
+		limit = { has_game_rule = four_for_duke }
+		multiply = 4
+	}
+	else_if = {
+		limit = { has_game_rule = five_for_duke }
+		multiply = 5
+	}
+}
+
+additional_domain_limit_for_king = {
+	value = 1
+	if = {
+		limit = { has_game_rule = two_for_king }
+		multiply = 2
+	}
+	else_if = {
+		limit = { has_game_rule = three_for_king }
+		multiply = 3
+	}
+	else_if = {
+		limit = { has_game_rule = four_for_king }
+		multiply = 4
+	}
+	else_if = {
+		limit = { has_game_rule = five_for_king }
+		multiply = 5
+	}
+	else_if = {
+		limit = { has_game_rule = six_for_king }
+		multiply = 6
+	}
+	else_if = {
+		limit = { has_game_rule = seven_for_king }
+		multiply = 7
+	}
+}
+
+additional_domain_limit_for_emperor = {
+	value = 1
+	if = {
+		limit = { has_game_rule = two_for_emperor }
+		multiply = 2
+	}
+	else_if = {
+		limit = { has_game_rule = three_for_emperor }
+		multiply = 3
+	}
+	else_if = {
+		limit = { has_game_rule = four_for_emperor }
+		multiply = 4
+	}
+	else_if = {
+		limit = { has_game_rule = five_for_emperor }
+		multiply = 5
+	}
+	else_if = {
+		limit = { has_game_rule = six_for_emperor }
+		multiply = 6
+	}
+	else_if = {
+		limit = { has_game_rule = seven_for_emperor }
+		multiply = 7
+	}
+}
+
+additional_domain_limit_for_hegemon = {
+	value = 1
+	if = {
+		limit = { has_game_rule = two_for_hegemon }
+		multiply = 2
+	}
+	else_if = {
+		limit = { has_game_rule = three_for_hegemon }
+		multiply = 3
+	}
+	else_if = {
+		limit = { has_game_rule = four_for_hegemon }
+		multiply = 4
+	}
+	else_if = {
+		limit = { has_game_rule = five_for_hegemon }
+		multiply = 5
+	}
+	else_if = {
+		limit = { has_game_rule = six_for_hegemon }
+		multiply = 6
+	}
+	else_if = {
+		limit = { has_game_rule = seven_for_hegemon }
+		multiply = 7
+	}
+}
+
+additional_domain_limit_correction = {
+	value = 0
+	if = {
+		limit = { highest_held_title_tier != tier_county }
+		subtract = additional_domain_limit_for_count
+	}
+	if = {
+		limit = { highest_held_title_tier != tier_duchy }
+		subtract = additional_domain_limit_for_duke
+	}
+	if = {
+		limit = { highest_held_title_tier != tier_kingdom }
+		subtract = additional_domain_limit_for_king
+	}
+	if = {
+		limit = { highest_held_title_tier != tier_empire }
+		subtract = additional_domain_limit_for_emperor
+	}
+	if = {
+		limit = { highest_held_title_tier != tier_hegemony }
+		subtract = additional_domain_limit_for_hegemon
+	}
+}
+
+additional_domain_limit_from_stewardship = {
+	value = stewardship
+	if = {
+		limit = { has_game_rule = twenty_four_per_stewardship }
+		divide = 24
+	}
+	else_if = {
+		limit = { has_game_rule = eighteen_per_stewardship }
+		divide = 18
+	}
+	else_if = {
+		limit = { has_game_rule = twelve_per_stewardship }
+		divide = 12
+	}
+	else_if = {
+		limit = { has_game_rule = six_per_stewardship }
+		divide = 6
+	}
+	floor = yes
+	subtract = 100
+}

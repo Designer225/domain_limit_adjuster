@@ -1,0 +1,4 @@
+﻿
+NDomain = {
+    STEWARDSHIP_SKILL_FOR_DOMAIN_LIMIT_INCREASE = 200	# domain limit += floor( <stewardship skill> / STEWARDSHIP_SKILL_FOR_DOMAIN_LIMIT_INCREASE )
+}

@@ -1,0 +1,120 @@
+﻿
+on_title_destroyed = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_title_gain = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_title_gain_inheritance = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_title_gain_usurpation = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_title_lost = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_rank_up = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_rank_down = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_primary_title_change = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_game_start = {
+	on_actions = {
+		on_domain_limit_modifier_update_no_scope
+	}
+}
+
+on_yearly_playable = {
+	on_actions = {
+		on_domain_limit_modifier_update
+	}
+}
+
+on_domain_limit_modifier_update_no_scope = {
+	effect = {
+		every_ruler = {
+			trigger_event = {
+				on_action = on_domain_limit_modifier_update
+			}
+		}
+	}
+}
+
+on_domain_limit_modifier_update = {
+	effect = {
+		remove_all_character_modifier_instances = additional_domain_limit_for_count
+		remove_all_character_modifier_instances = additional_domain_limit_for_duke
+		remove_all_character_modifier_instances = additional_domain_limit_for_king
+		remove_all_character_modifier_instances = additional_domain_limit_for_emperor
+		remove_all_character_modifier_instances = additional_domain_limit_for_hegemon
+		remove_all_character_modifier_instances = additional_domain_limit_from_stewardship
+		if = {
+			limit = {
+				NOT = { has_game_rule = none_for_count }
+				highest_held_title_tier = tier_county
+			}
+			add_character_modifier = additional_domain_limit_for_count
+		}
+		else_if = {
+			limit = {
+				NOT = { has_game_rule = none_for_duke }
+				highest_held_title_tier = tier_duchy
+			}
+			add_character_modifier = additional_domain_limit_for_duke
+		}
+		else_if = {
+			limit = {
+				NOT = { has_game_rule = none_for_king }
+				highest_held_title_tier = tier_kingdom
+			}
+			add_character_modifier = additional_domain_limit_for_king
+		}
+		else_if = {
+			limit = {
+				NOT = { has_game_rule = none_for_emperor }
+				highest_held_title_tier = tier_empire
+			}
+			add_character_modifier = additional_domain_limit_for_emperor
+		}
+		else_if = {
+			limit = {
+				NOT = { has_game_rule = none_for_hegemon }
+				highest_held_title_tier = tier_hegemony
+			}
+			add_character_modifier = additional_domain_limit_for_hegemon
+		}
+		if = {
+			limit = { NOT = { has_game_rule = none_from_stewardship } }
+			add_character_modifier = additional_domain_limit_from_stewardship
+		}
+	}
+}
