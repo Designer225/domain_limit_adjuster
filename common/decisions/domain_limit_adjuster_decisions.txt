@@ -13,6 +13,9 @@ immediate_update_domain_limit_decision = {
 	}
 
 	effect = {
+		trigger_event = {
+			on_action = yearly_domain_limit_modifier_update
+		}
 		every_ruler = {
 			trigger_event = {
 				on_action = on_domain_limit_modifier_update

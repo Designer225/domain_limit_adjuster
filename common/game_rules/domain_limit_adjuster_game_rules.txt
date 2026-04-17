@@ -1,69 +1,69 @@
 ﻿
 additional_domain_limit_for_count = {
-	categories = { difficulty domain_limit_adjuster }
+	categories = { tweaks domain_limit_adjuster }
 	default = none_for_count
 	none_for_count = {}
-	one_for_count = { apply_modifier = all:additional_domain_limit_one }
-	two_for_count = { apply_modifier = all:additional_domain_limit_two }
-	three_for_count = { apply_modifier = all:additional_domain_limit_three }
+	one_for_count = {}
+	two_for_count = {}
+	three_for_count = {}
 }
 
 additional_domain_limit_for_duke = {
-	categories = { difficulty domain_limit_adjuster }
+	categories = { tweaks domain_limit_adjuster }
 	default = none_for_duke
 	none_for_duke = {}
-	one_for_duke = { apply_modifier = all:additional_domain_limit_one }
-	two_for_duke = { apply_modifier = all:additional_domain_limit_two }
-	three_for_duke = { apply_modifier = all:additional_domain_limit_three }
-	four_for_duke = { apply_modifier = all:additional_domain_limit_four }
-	five_for_duke = { apply_modifier = all:additional_domain_limit_five }
+	one_for_duke = {}
+	two_for_duke = {}
+	three_for_duke = {}
+	four_for_duke = {}
+	five_for_duke = {}
 }
 
 additional_domain_limit_for_king = {
-	categories = { difficulty domain_limit_adjuster }
+	categories = { tweaks domain_limit_adjuster }
 	default = none_for_king
 	none_for_king = {}
-	one_for_king = { apply_modifier = all:additional_domain_limit_one }
-	two_for_king = { apply_modifier = all:additional_domain_limit_two }
-	three_for_king = { apply_modifier = all:additional_domain_limit_three }
-	four_for_king = { apply_modifier = all:additional_domain_limit_four }
-	five_for_king = { apply_modifier = all:additional_domain_limit_five }
-	six_for_king = { apply_modifier = all:additional_domain_limit_six }
-	seven_for_king = { apply_modifier = all:additional_domain_limit_seven }
+	one_for_king = {}
+	two_for_king = {}
+	three_for_king = {}
+	four_for_king = {}
+	five_for_king = {}
+	six_for_king = {}
+	seven_for_king = {}
 }
 
 additional_domain_limit_for_emperor = {
-	categories = { difficulty domain_limit_adjuster }
+	categories = { tweaks domain_limit_adjuster }
 	default = none_for_emperor
 	none_for_emperor = {}
-	one_for_emperor = { apply_modifier = all:additional_domain_limit_one }
-	two_for_emperor = { apply_modifier = all:additional_domain_limit_two }
-	three_for_emperor = { apply_modifier = all:additional_domain_limit_three }
-	four_for_emperor = { apply_modifier = all:additional_domain_limit_four }
-	five_for_emperor = { apply_modifier = all:additional_domain_limit_five }
-	six_for_emperor = { apply_modifier = all:additional_domain_limit_six }
-	seven_for_emperor = { apply_modifier = all:additional_domain_limit_seven }
+	one_for_emperor = {}
+	two_for_emperor = {}
+	three_for_emperor = {}
+	four_for_emperor = {}
+	five_for_emperor = {}
+	six_for_emperor = {}
+	seven_for_emperor = {}
 }
 
 additional_domain_limit_for_hegemon = {
-	categories = { difficulty domain_limit_adjuster }
+	categories = { tweaks domain_limit_adjuster }
 	default = none_for_hegemon
 	none_for_hegemon = {}
-	one_for_hegemon = { apply_modifier = all:additional_domain_limit_one }
-	two_for_hegemon = { apply_modifier = all:additional_domain_limit_two }
-	three_for_hegemon = { apply_modifier = all:additional_domain_limit_three }
-	four_for_hegemon = { apply_modifier = all:additional_domain_limit_four }
-	five_for_hegemon = { apply_modifier = all:additional_domain_limit_five }
-	six_for_hegemon = { apply_modifier = all:additional_domain_limit_six }
-	seven_for_hegemon = { apply_modifier = all:additional_domain_limit_seven }
+	one_for_hegemon = {}
+	two_for_hegemon = {}
+	three_for_hegemon = {}
+	four_for_hegemon = {}
+	five_for_hegemon = {}
+	six_for_hegemon = {}
+	seven_for_hegemon = {}
 }
 
 additional_domain_limit_from_stewardship = {
-	categories = { difficulty domain_limit_adjuster }
+	categories = { tweaks domain_limit_adjuster }
 	default = none_from_stewardship
 	none_from_stewardship = {}
-	twenty_four_per_stewardship = { apply_modifier = all:additional_domain_limit_stewardship }
-	eighteen_per_stewardship = { apply_modifier = all:additional_domain_limit_stewardship }
-	twelve_per_stewardship = { apply_modifier = all:additional_domain_limit_stewardship }
-	six_per_stewardship = { apply_modifier = all:additional_domain_limit_stewardship }
+	twenty_four_per_stewardship = {}
+	eighteen_per_stewardship = {}
+	twelve_per_stewardship = {}
+	six_per_stewardship = {}
 }

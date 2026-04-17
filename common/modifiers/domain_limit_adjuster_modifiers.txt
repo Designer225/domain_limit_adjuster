@@ -1,77 +1,36 @@
 ﻿
 additional_domain_limit_for_count = {
-	icon = stewardship_positive
+	icon = stewardship_neutral
 	domain_limit = 1
-	scale = { value = additional_domain_limit_correction }
+	scale = { value = global_var:additional_domain_limit_for_count_add }
 }
 
 additional_domain_limit_for_duke = {
-	icon = stewardship_positive
+	icon = stewardship_neutral
 	domain_limit = 1
-	scale = { value = additional_domain_limit_correction }
+	scale = { value = global_var:additional_domain_limit_for_duke_add }
 }
 
 additional_domain_limit_for_king = {
-	icon = stewardship_positive
+	icon = stewardship_neutral
 	domain_limit = 1
-	scale = { value = additional_domain_limit_correction }
+	scale = { value = global_var:additional_domain_limit_for_king_add }
 }
 
 additional_domain_limit_for_emperor = {
-	icon = stewardship_positive
+	icon = stewardship_neutral
 	domain_limit = 1
-	scale = { value = additional_domain_limit_correction }
+	scale = { value = global_var:additional_domain_limit_for_emperor_add }
 }
 
 additional_domain_limit_for_hegemon = {
-	icon = stewardship_positive
+	icon = stewardship_neutral
 	domain_limit = 1
-	scale = { value = additional_domain_limit_correction }
+	scale = { value = global_var:additional_domain_limit_for_hegemon_add }
 }
 
 additional_domain_limit_from_stewardship = {
-	icon = stewardship_positive
+	icon = stewardship_neutral
 	domain_limit = 1
 	scale = { value = additional_domain_limit_from_stewardship }
-}
-
-# dummy modifiers that exist to get neutered because previous modifiers are applied after titles have changed
-additional_domain_limit_one = {
-	icon = stewardship_positive
-	domain_limit = 1
-}
-
-additional_domain_limit_two = {
-	icon = stewardship_positive
-	domain_limit = 2
-}
-
-additional_domain_limit_three = {
-	icon = stewardship_positive
-	domain_limit = 3
-}
-
-additional_domain_limit_four = {
-	icon = stewardship_positive
-	domain_limit = 4
-}
-
-additional_domain_limit_five = {
-	icon = stewardship_positive
-	domain_limit = 5
-}
-
-additional_domain_limit_six = {
-	icon = stewardship_positive
-	domain_limit = 6
-}
-
-additional_domain_limit_seven = {
-	icon = stewardship_positive
-	domain_limit = 7
-}
-
-additional_domain_limit_stewardship = {
-	icon = stewardship_positive
-	domain_limit = 100
 }
