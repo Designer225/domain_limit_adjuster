@@ -64,6 +64,7 @@ on_game_start_after_lobby = {
 yearly_global_pulse = {
 	on_actions = {
 		yearly_domain_limit_modifier_update
+		on_domain_limit_modifier_update_no_scope
 	}
 }
 
